@@ -1,5 +1,28 @@
 # @cloudflare/create-nimbus-docs
 
+## 0.10.0
+
+### Minor Changes
+
+- [#463](https://github.com/cloudflare/nimbus/pull/463) [`516fe1a`](https://github.com/cloudflare/nimbus/commit/516fe1aeabac917c04edd9230d2d95839db58268) Thanks [@MohamedH1998](https://github.com/MohamedH1998)! - - New `api-example`, `api-fields` and `api-operations` components show an operation's request and response, its fields, or a list of operations in a guide, by coordinate. Install them with `nimbus-docs add`.
+  - A page's Markdown renders them as code blocks, tables and links.
+  - An unknown coordinate, field or sample name fails the build.
+
+### Patch Changes
+
+- [#455](https://github.com/cloudflare/nimbus/pull/455) [`967cffe`](https://github.com/cloudflare/nimbus/commit/967cffe5829a47803694cdc9d1867ee5d3b46fd2) Thanks [@MohamedH1998](https://github.com/MohamedH1998)! - - `astro check` runs again on new sites installed with npm or bun, instead of failing with `convertToTsx is not a function`. If an existing npm or bun site fails this way, remove the starter's `"@emnapi/runtime": "1.11.3"` from its `devDependencies`, delete `node_modules` and the lockfile, and reinstall.
+
+- [#441](https://github.com/cloudflare/nimbus/pull/441) [`e641ab1`](https://github.com/cloudflare/nimbus/commit/e641ab132c7d8ceb6d40b3cb60e80b85cdd177c6) Thanks [@ematipico](https://github.com/ematipico)! - - An API field list's `{ 3 properties }` toggles open and close as soon as the page shows, before its JavaScript loads, and without it.
+  - Screen readers name each toggle after its field or union option, as in "settings, 3 properties", rather than "3 properties" alone. They reach it after the field's description, and so does Tab.
+  - Safari's Tab key reaches the toggles.
+  - In browsers without CSS `anchor-scope` (Chrome before 131, Firefox before 147, Safari before 26), a toggle sits under its field's description instead of at the end of the signature line.
+
+- [#329](https://github.com/cloudflare/nimbus/pull/329) [`8bf3b4d`](https://github.com/cloudflare/nimbus/commit/8bf3b4db9dc8ee3a78dab3258a04e510d9b5e366) Thanks [@MohamedH1998](https://github.com/MohamedH1998)! - Nimbus serves `/nimbus-api/coordinates.json` itself, so new sites have no `src/pages/nimbus-api/coordinates.json.ts`. An existing site's file keeps serving the path and wins; `nimbus-docs check` says when it's the starter's unchanged copy, which can be deleted.
+
+- [#438](https://github.com/cloudflare/nimbus/pull/438) [`15bbbb3`](https://github.com/cloudflare/nimbus/commit/15bbbb3c56c488f2e3e4c477e1cc09158d91b1f4) Thanks [@MohamedH1998](https://github.com/MohamedH1998)! - - The Authorization section names a security scheme by its display name when the spec gives one, and shows its description.
+
+- [#440](https://github.com/cloudflare/nimbus/pull/440) [`5939ce4`](https://github.com/cloudflare/nimbus/commit/5939ce4157356907aac5708b0b05abf28212028f) Thanks [@MohamedH1998](https://github.com/MohamedH1998)! - - An inline scalar union option's description renders as Markdown, like a field's, instead of showing its backticks and links as text.
+
 ## 0.9.1
 
 ### Patch Changes

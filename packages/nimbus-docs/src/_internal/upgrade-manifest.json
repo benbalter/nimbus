@@ -1458,7 +1458,7 @@
     },
     {
       "id": "api-field-toggles",
-      "introducedIn": "0.20.3",
+      "introducedIn": "0.21.0",
       "mode": "optional",
       "changeset": "field-toggles-without-javascript",
       "summary": "Optionally make API field toggles work without JavaScript and name them for screen readers: a { 3 properties } toggle opens before the page's script loads, and is read as \"settings, 3 properties\".",
@@ -1476,7 +1476,7 @@
     },
     {
       "id": "union-option-description-html",
-      "introducedIn": "0.20.3",
+      "introducedIn": "0.21.0",
       "mode": "optional",
       "changeset": "union-option-description-html",
       "summary": "Optionally render a union option's description as Markdown, as field descriptions are: it showed its backticks and links as text.",
@@ -1492,7 +1492,7 @@
     },
     {
       "id": "api-auth-scheme-names",
-      "introducedIn": "0.20.3",
+      "introducedIn": "0.21.0",
       "mode": "optional",
       "changeset": "scheme-names-deprecation-images",
       "summary": "Optionally name each auth scheme by its x-displayName and show its description in an API page's Authorization section, instead of its key alone.",
